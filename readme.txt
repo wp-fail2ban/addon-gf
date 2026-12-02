@@ -1,17 +1,17 @@
 === WP fail2ban - Gravity Forms ===
 Contributors: invisnet
 Donate link: https://paypal.me/invisnet/
-Author URI: https://invis.net/?utm_source=wordpress.org&utm_medium=readme&utm_campaign=WPf2b%2B%2B%2Fgravityforms-1.1.0
-Plugin URI: https://addons.wp-fail2ban.com/gravity-forms/?utm_source=wordpress.org&utm_medium=readme&utm_campaign=WPf2b%2B%2B%2Fgravityforms-1.1.0
+Author URI: https://invis.net/?utm_source=wordpress.org&utm_medium=readme&utm_campaign=WPf2b%2B%2B%2Fgravityforms-1.2.0
+Plugin URI: https://addons.wp-fail2ban.com/gravity-forms/?utm_source=wordpress.org&utm_medium=readme&utm_campaign=WPf2b%2B%2B%2Fgravityforms-1.2.0
 Tags: fail2ban, security, spam, gravity forms, classicpress
 Requires at least: 4.9
 Tested up to: 5.6
-Stable tag: 1.1.0
+Stable tag: 1.2.0
 Requires PHP: 7.3
-License: GPLv2 or later
-License URI: http://www.gnu.org/licenses/gpl-2.0.html
+License: GPLv3 or later
+License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
-[*WP fail2ban*](https://wp-fail2ban.com/?utm_source=wordpress.org&utm_medium=readme&utm_campaign=WPf2b%2B%2B%2Fgravityforms-1.1.0) integration with Gravity Forms to log spam form submissions.
+[*WP fail2ban*](https://wp-fail2ban.com/?utm_source=wordpress.org&utm_medium=readme&utm_campaign=WPf2b%2B%2B%2Fgravityforms-1.2.0) integration with Gravity Forms to log spam form submissions.
 
 == Description ==
 
@@ -25,6 +25,9 @@ No matter how good your anti-spam measures, some will get past. This add-on logs
 1. Add `wordpress-gravityforms-extra.conf` to your `fail2ban` configuration.
 
 == Changelog ==
+
+= 1.2.0 =
+* Compatibility changes for upcoming `WPf2b` release.
 
 = 1.1.0 =
 * Bugfix.
@@ -42,6 +45,9 @@ No matter how good your anti-spam measures, some will get past. This add-on logs
 * Initial release.
 
 == Upgrade Notice ==
+
+= 1.2.0 =
+Compatibility release. You do not need to update your `fail2ban` filters.
 
 = 1.1.0 =
 You will need to re-activate the plugin after upgrading. You do not need to update your `fail2ban` filters.
