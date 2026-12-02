@@ -6,7 +6,7 @@ Plugin URI: https://wp-fail2ban.com/add-ons/gravity-forms/
 Tags: fail2ban, security, spam, gravity forms
 Requires at least: 4.9
 Tested up to: 5.1
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 Requires PHP: 5.3
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -25,6 +25,9 @@ No matter how good your anti-spam measures, some will get past. This add-on logs
 1. Add `wordpress-gravityforms-extra.conf` to your `fail2ban` configuration.
 
 == Changelog ==
+
+= 1.0.1 =
+* Fix Freemius slug.
 
 = 1.0 =
 * Initial release.
