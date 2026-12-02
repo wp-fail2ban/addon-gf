@@ -1,5 +1,6 @@
 <?php
 
+declare ( strict_types = 1 );
 /**
  * Freemius integration.
  *
@@ -115,12 +116,21 @@ function wpf2b_addon_gform_fs_init()
     
     if ( wpf2b_addon_gform_fs_is_parent_active_and_loaded() ) {
         // Init Freemius.
-        wpf2b_addon_gform_fs();
-        // Signal that the add-on's SDK was initiated.
-        do_action( 'wpf2b_addon_gform_fs_loaded' );
-        require_once 'functions.php';
-        require_once 'init.php';
-        add_action( 'init', WP_FAIL2BAN_ADDON_GRAVITY_FORMS_NS . '\\init' );
+        
+        if ( null === ($fs = wpf2b_addon_gform_fs()) ) {
+            // @TODO
+        } else {
+            $fs->add_filter( 'redirect_on_activation', function ( $true ) {
+                assert( $true );
+                fs_redirect( network_admin_url( 'admin.php?page=wp-fail2ban_addon_gravityforms' ) );
+            } );
+            // Signal that the add-on's SDK was initiated.
+            do_action( 'wpf2b_addon_gform_fs_loaded' );
+            require_once 'functions.php';
+            require_once 'init.php';
+            add_action( 'init', WP_FAIL2BAN_ADDON_GRAVITY_FORMS_NS . '\\init' );
+        }
+    
     } else {
         // Parent is inactive, add your error handling here.
     }

@@ -1,16 +1,19 @@
-<?php
+<?php declare(strict_types=1);
 /**
  * Constants
  *
  * @package wp-fail2ban-addon-gravity-forms
- * @since 1.1.0
+ * @since   1.1.0
  */
 namespace com\wp_fail2ban\addons\GravityForms;
 
 // @codeCoverageIgnoreStart
 
 if (!defined('WP_FAIL2BAN_ADDON_GRAVITY_FORMS_VER')) {
-    define('WP_FAIL2BAN_ADDON_GRAVITY_FORMS_VER', '1.2.0');
+    define('WP_FAIL2BAN_ADDON_GRAVITY_FORMS_VER', '1.3.0');
+}
+if (!defined('WP_FAIL2BAN_ADDON_GRAVITY_FORMS_VER_SHORT')) {
+    define('WP_FAIL2BAN_ADDON_GRAVITY_FORMS_VER_SHORT', '1');
 }
 if (!defined('WP_FAIL2BAN_ADDON_GRAVITY_FORMS_DIR')) {
     define('WP_FAIL2BAN_ADDON_GRAVITY_FORMS_DIR', __DIR__);

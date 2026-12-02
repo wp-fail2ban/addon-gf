@@ -1,4 +1,4 @@
-<?php
+<?php declare(strict_types=1);
 /**
  * Functions
  *
@@ -12,13 +12,14 @@ defined('ABSPATH') or exit;
 /**
  * Register plugin messages with WP fail2ban
  *
- * @since 1.0.0
+ * @since  1.3.0    Add return type
+ * @since  1.0.0
  *
  * @return void
  *
  * @wp-f2b-extra \(WPf2b\+\+/gravityforms\) Spam form submission
  */
-function wp_fail2ban_register_plugin()
+function wp_fail2ban_register_plugin(): void
 {
     try {
         do_action('wp_fail2ban_register_plugin', 'WPf2b++/gravityforms', '<b>WPf2b++</b> | Gravity Forms');
