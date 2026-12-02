@@ -28,6 +28,7 @@ function wp_fail2ban_register_plugin(): void
             'fail'          => 'soft',
             'priority'      => LOG_NOTICE,
             'event_class'   => 'Spam',
+            'event_desc'    => __('Spam form', WP_FAIL2BAN_ADDON_GRAVITY_FORMS_I18N),
             'event_id'      => 0x0001,
             'message'       => 'Spam form submission',
             'vars'          => []

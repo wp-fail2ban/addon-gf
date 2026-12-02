@@ -32,7 +32,7 @@ function splash()
         'links' => [
             'Blog'      => "https://addons.wp-fail2ban.com/blog/{$utm}&addon=gravity-forms",
             'Guide'     => "https://life-with.wp-fail2ban.com/add-ons/gravity-forms/{$utm}",
-            'Support'   => "https://forums.invis.net/c/wp-fail2ban-add-ons/gravity-forms/{$utm}"
+            'Support'   => "https://forums.invis.net/c/wp-fail2ban-gravity-forms/support/{$utm}"
         ]
     ];
     ?>
@@ -46,8 +46,8 @@ function splash()
             <div class="inside">
               <section>
                 <h3>Comments? Suggestions? Need Help?</h3>
-                <p>There&rsquo;s a <a href="https://forums.invis.net/c/wp-fail2ban-add-ons/gravity-forms<?=$utm?>" rel="noopener" target="_blank">forum for that</a>!</p>
-                <p>Please note that <b>support</b> is <b>ONLY</b> available via the <b><a href="https://forums.invis.net/c/wp-fail2ban-add-ons/gravity-forms<?=$utm?>" rel="noopener" target="_blank">forum</a></b>.</p>
+                <p>There&rsquo;s a <a href="<?=$logo_box['links']['Support']?>" rel="noopener" target="_blank">forum for that</a>!</p>
+                <p>Please note that <b>support</b> is <b>ONLY</b> available via the <b><a href="<?=$logo_box['links']['Support']?>" rel="noopener" target="_blank">forum</a></b>.</p>
                 <h6>Thanks for using WP fail2ban!</h6>
               </section>
               <hr>

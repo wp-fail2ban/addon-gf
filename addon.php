@@ -4,7 +4,7 @@
  * Plugin URI: https://addons.wp-fail2ban.com/gravity-forms/
  * Description: Integration with Gravity Forms - log spam form submissions.
  * Text Domain: wp-fail2ban-addon-gforms
- * Version: 1.3.1
+ * Version: 2.0.0
  * Author: Charles Lecklider
  * Author URI: https://invis.net/
  * License: GPLv3
@@ -51,8 +51,6 @@ namespace com\wp_fail2ban\addons\GravityForms;
 defined('ABSPATH') or exit;
 
 require_once __DIR__.'/constants.php';
-
-defined('DOING_CRON') and exit;
 
 require_once __DIR__.'/freemius.php';
 
