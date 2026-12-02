@@ -1,21 +1,21 @@
 === WP fail2ban - Gravity Forms ===
 Contributors: invisnet
 Donate link: https://paypal.me/invisnet/
-Author URI: https://charles.lecklider.org/
-Plugin URI: https://wp-fail2ban.com/add-ons/gravity-forms/
-Tags: fail2ban, security, spam, gravity forms, brute force, protection, classicpress
+Author URI: https://invis.net/?utm_source=wordpress.org&utm_medium=readme&utm_campaign=WPf2b%2B%2B%2Fgravityforms-1.1.0
+Plugin URI: https://addons.wp-fail2ban.com/gravity-forms/?utm_source=wordpress.org&utm_medium=readme&utm_campaign=WPf2b%2B%2B%2Fgravityforms-1.1.0
+Tags: fail2ban, security, spam, gravity forms, classicpress
 Requires at least: 4.9
-Tested up to: 5.4
-Stable tag: 1.0.2
-Requires PHP: 5.3
+Tested up to: 5.6
+Stable tag: 1.1.0
+Requires PHP: 7.3
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-Integration with Gravity Forms: log spam form submissions.
+[*WP fail2ban*](https://wp-fail2ban.com/?utm_source=wordpress.org&utm_medium=readme&utm_campaign=WPf2b%2B%2B%2Fgravityforms-1.1.0) integration with Gravity Forms to log spam form submissions.
 
 == Description ==
 
-No matter how good your anti-spam measures, some will get past. This add-on logs spam form submissions via *WP fail2ban*, and provides a new filter for `fail2ban`.
+No matter how good your anti-spam measures, some will get past. This add-on logs spam form submissions via [*WP fail2ban*](https://wordpress.org/plugins/wp-fail2ban/), and provides a new filter for `fail2ban`.
 
 == Installation ==
 
@@ -25,6 +25,12 @@ No matter how good your anti-spam measures, some will get past. This add-on logs
 1. Add `wordpress-gravityforms-extra.conf` to your `fail2ban` configuration.
 
 == Changelog ==
+
+= 1.1.0 =
+* Bugfix.
+* Bump minimum PHP version to 7.3.
+* Multisite: change to network-only activation.
+* Complete refactoring.
 
 = 1.0.2 =
 * Use correct activation landing page.
@@ -36,6 +42,9 @@ No matter how good your anti-spam measures, some will get past. This add-on logs
 * Initial release.
 
 == Upgrade Notice ==
+
+= 1.1.0 =
+You will need to re-activate the plugin after upgrading. You do not need to update your `fail2ban` filters.
 
 = 1.0.2 =
 This is a cosmetic bugfix. You do not need to update your filters.
