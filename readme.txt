@@ -3,10 +3,10 @@ Contributors: invisnet
 Donate link: https://paypal.me/invisnet/
 Author URI: https://charles.lecklider.org/
 Plugin URI: https://wp-fail2ban.com/add-ons/gravity-forms/
-Tags: fail2ban, security, spam, gravity forms
+Tags: fail2ban, security, spam, gravity forms, brute force, protection, classicpress
 Requires at least: 4.9
-Tested up to: 5.1
-Stable tag: 1.0.1
+Tested up to: 5.4
+Stable tag: 1.0.2
 Requires PHP: 5.3
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -26,9 +26,17 @@ No matter how good your anti-spam measures, some will get past. This add-on logs
 
 == Changelog ==
 
+= 1.0.2 =
+* Use correct activation landing page.
+
 = 1.0.1 =
 * Fix Freemius slug.
 
 = 1.0 =
 * Initial release.
+
+== Upgrade Notice ==
+
+= 1.0.2 =
+This is a cosmetic bugfix. You do not need to update your filters.
 

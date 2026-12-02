@@ -4,7 +4,7 @@
  * Plugin Name: WP fail2ban - Gravity Forms
  * Plugin URI: https://wp-fail2ban.com/add-ons/gravity-forms/
  * Description: Integration with Gravity Forms - log spam form submissions.
- * Version: 1.0.1
+ * Version: 1.0.2
  * Author: Charles Lecklider
  * Author URI: https://charles.lecklider.org/
  * License: GPLv2
@@ -60,7 +60,7 @@ if ( !function_exists( __NAMESPACE__ . '\\wpf2b_addon_gform_fs' ) ) {
                 'public_key'       => 'pk_8c5d4d69296f78a9827a02d66732b',
                 'is_premium'       => false,
                 'has_paid_plans'   => false,
-                'is_org_compliant' => false,
+                'is_org_compliant' => true,
                 'parent'           => array(
                 'id'         => '3072',
                 'slug'       => 'wp-fail2ban',
@@ -68,7 +68,7 @@ if ( !function_exists( __NAMESPACE__ . '\\wpf2b_addon_gform_fs' ) ) {
                 'name'       => 'WP fail2ban',
             ),
                 'menu'             => array(
-                'first-path' => 'admin.php?page=wp-fail2ban-settings&tab=welcome',
+                'first-path' => 'admin.php?page=wp-fail2ban',
                 'support'    => false,
             ),
                 'is_live'          => true,
