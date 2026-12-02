@@ -6,7 +6,7 @@ Plugin URI: https://addons.wp-fail2ban.com/gravity-forms/?utm_source=wordpress.o
 Tags: fail2ban, security, spam, gravity forms, classicpress
 Requires at least: 4.9
 Tested up to: 5.9
-Stable tag: 1.3.0
+Stable tag: 1.3.1
 Requires PHP: 7.4
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -25,6 +25,9 @@ No matter how good your anti-spam measures, some will get past. This add-on logs
 1. Add `wordpress-gravityforms-extra.conf` to your `fail2ban` configuration.
 
 == Changelog ==
+
+= 1.3.1 =
+* Fix type error with 4.4.0.
 
 = 1.3.0 =
 * Compatibility changes for latest `WPf2b` release.
@@ -49,6 +52,9 @@ No matter how good your anti-spam measures, some will get past. This add-on logs
 * Initial release.
 
 == Upgrade Notice ==
+
+= 1.3.1 =
+Important (not security) bugfix release. You do not need to update your `fail2ban` filters.
 
 = 1.3.0 =
 Compatibility release; requires *WP fail2ban* **4.4.0** or later. You do not need to update your `fail2ban` filters.

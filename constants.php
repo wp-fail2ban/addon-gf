@@ -10,7 +10,7 @@ namespace com\wp_fail2ban\addons\GravityForms;
 // @codeCoverageIgnoreStart
 
 if (!defined('WP_FAIL2BAN_ADDON_GRAVITY_FORMS_VER')) {
-    define('WP_FAIL2BAN_ADDON_GRAVITY_FORMS_VER', '1.3.0');
+    define('WP_FAIL2BAN_ADDON_GRAVITY_FORMS_VER', '1.3.1');
 }
 if (!defined('WP_FAIL2BAN_ADDON_GRAVITY_FORMS_VER_SHORT')) {
     define('WP_FAIL2BAN_ADDON_GRAVITY_FORMS_VER_SHORT', '1');
@@ -23,5 +23,8 @@ if (!defined('WP_FAIL2BAN_ADDON_GRAVITY_FORMS_FILE')) {
 }
 if (!defined('WP_FAIL2BAN_ADDON_GRAVITY_FORMS_NS')) {
     define('WP_FAIL2BAN_ADDON_GRAVITY_FORMS_NS', __NAMESPACE__);
+}
+if (!defined('WP_FAIL2BAN_ADDON_GRAVITY_FORMS_PLUGIN_SLUG')) {
+    define('WP_FAIL2BAN_ADDON_GRAVITY_FORMS_PLUGIN_SLUG', 'WPf2b++/gravityforms');
 }
 

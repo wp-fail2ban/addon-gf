@@ -22,8 +22,8 @@ defined('ABSPATH') or exit;
 function wp_fail2ban_register_plugin(): void
 {
     try {
-        do_action('wp_fail2ban_register_plugin', 'WPf2b++/gravityforms', '<b>WPf2b++</b> | Gravity Forms');
-        do_action('wp_fail2ban_register_message', 'WPf2b++/gravityforms', [
+        do_action('wp_fail2ban_register_plugin', WP_FAIL2BAN_ADDON_GRAVITY_FORMS_PLUGIN_SLUG, '<b>WPf2b++</b> | Gravity Forms');
+        do_action('wp_fail2ban_register_message', WP_FAIL2BAN_ADDON_GRAVITY_FORMS_PLUGIN_SLUG, [
             'slug'          => 'gform_spam',
             'fail'          => 'soft',
             'priority'      => LOG_NOTICE,
@@ -53,7 +53,7 @@ function gform_entry_created($lead, $form)
 {
     if ('spam' == $lead['status']) {
         try {
-            do_action('wp_fail2ban_log_message', 'gform_spam', []);
+            do_action('wp_fail2ban_log_message', WP_FAIL2BAN_ADDON_GRAVITY_FORMS_PLUGIN_SLUG, 'gform_spam', []);
         } catch (\InvalidArgumentException $e) { // @codeCoverageIgnore
             // failed to register previously
         }
