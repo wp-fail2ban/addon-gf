@@ -1,0 +1,41 @@
+<?php return array(
+    'root' => array(
+        'name' => 'wp-fail2ban/addon-gf',
+        'pretty_version' => 'dev-master',
+        'version' => 'dev-master',
+        'reference' => 'f7863a07025496e5b69585557a8ea5590cb04e49',
+        'type' => 'library',
+        'install_path' => __DIR__ . '/../../',
+        'aliases' => array(),
+        'dev' => true,
+    ),
+    'versions' => array(
+        'wp-fail2ban/addon-gf' => array(
+            'pretty_version' => 'dev-master',
+            'version' => 'dev-master',
+            'reference' => 'f7863a07025496e5b69585557a8ea5590cb04e49',
+            'type' => 'library',
+            'install_path' => __DIR__ . '/../../',
+            'aliases' => array(),
+            'dev_requirement' => false,
+        ),
+        'wp-fail2ban/lib-activation' => array(
+            'pretty_version' => '2.1.1',
+            'version' => '2.1.1.0',
+            'reference' => '004ad4372b8bdf76ff36f1dfef720c0ef425c970',
+            'type' => 'library',
+            'install_path' => __DIR__ . '/../wp-fail2ban/lib-activation',
+            'aliases' => array(),
+            'dev_requirement' => false,
+        ),
+        'wp-fail2ban/lib-logobox' => array(
+            'pretty_version' => '1.0.0',
+            'version' => '1.0.0.0',
+            'reference' => '790515af814bf9e1769a3d16ac4fc87ab6abb122',
+            'type' => 'library',
+            'install_path' => __DIR__ . '/../wp-fail2ban/lib-logobox',
+            'aliases' => array(),
+            'dev_requirement' => false,
+        ),
+    ),
+);
